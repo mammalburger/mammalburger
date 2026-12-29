@@ -1,4 +1,4 @@
-> <i>proship, propara, lolisho, zionists, & radqueer are not welcome. i block & hide freely.</i>
+> <i>proship, propara, lolisho, zionists, & radqueer are not welcome. i block & hide freely, but not often! it usually isn't permanent unless i'd rather not see you at all. also, if you are under 18 i'd prefer to not be friends. short conversations are fine though.</i>
 <img src="https://file.garden/Z3y8p4kSxSo_bbsX/basiibud.png" style="width: 100%;">
 <p align="center">
   <img src="https://file.garden/Z3y8p4kSxSo_bbsX/sparkly.gif" style="height: 14px;"> <b>jay</b> or wade . it / he . adult ( 21+ ). 2w3 so / sp . 
