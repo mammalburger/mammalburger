@@ -1,7 +1,7 @@
 > <i>proship, propara, lolisho, zionists, & radqueer are not welcome. i block & hide freely.</i>
 <img src="https://file.garden/Z3y8p4kSxSo_bbsX/basiibud.png" style="width: 100%;">
 <p align="center">
-  <img src="https://file.garden/Z3y8p4kSxSo_bbsX/sparkly.gif"> <b>jay</b> or wade . it / he . adult ( 21+ ). 2w3 so / sp . 
+  <img src="https://file.garden/Z3y8p4kSxSo_bbsX/sparkly.gif" style="height: 14px;"> <b>jay</b> or wade . it / he . adult ( 21+ ). 2w3 so / sp . 
   <br>
   <sub><b>usually offtab, whisper if you want to say something</b> or i might not see it.
     <br>i have terrible anxiety, so i may act skittish. i usually love to chat though!
