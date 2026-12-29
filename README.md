@@ -1,15 +1,18 @@
 > <i>proship, propara, lolisho, zionists, & radqueer are not welcome. i block & hide freely.</i>
-<img src="https://file.garden/Z3y8p4kSxSo_bbsX/ok/blue%20pagedoll.gif" align="left" style="width: 180px;">
-<br><b>JAY or WADE ✦ HE/IT ✦ ADULT</b>
-<br>
-<p>
-  <sub>usually offtab, whisper if you want to say something or i might 
-  <br>not see it. i don't look in local chat most of the time, sorry.</sub>
+<img src="https://file.garden/Z3y8p4kSxSo_bbsX/basiibud.png" style="width: 100%;">
+<p align="center">
+  <img src="https://file.garden/Z3y8p4kSxSo_bbsX/sparkly.gif"> <b>jay</b> or wade . it / he . adult ( 21+ ). 2w3 so / sp . 
+  <br>
+  <sub><b>usually offtab, whisper if you want to say something</b> or i might not see it.
+    <br>i have terrible anxiety, so i may act skittish. i usually love to chat though!
+    <br>i don't come on ponytown as often as i used to. feel free to ask for my discord!
+  </sub>
 </p>
+
+<p align="center">
   <sub>
-  i like great god grove, jrwi, endacopia, alice in wonderland, 
-  <br>the amazing digital circus, homestuck, in stars and time, 
-  <br>slimecicle, deadpool + more.
+  i like great god grove, jrwi, am i nima, homestuck, slimecicle, dandy's world,
+  <br>the amazing digital circus, in stars and time, deadpool + more.
   </sub>
   </p>
-<p><sup><a href="https://inspekta.atabook.org/">atabook</a> ♠ <a href="https://funny.straw.page/">strawpage</a> ♠ <a href="https://thedrain.nekoweb.org/">my website</a></sup></p>
+<p align="center"><sup><a href="https://inspekta.atabook.org/">atabook</a> • <a href="https://funny.straw.page/">strawpage</a> • <a href="https://thedrain.nekoweb.org/">my website</a> • <a href="https://toyhou.se/42426534.limbo#133149217">banner credit</a></sup></p>
